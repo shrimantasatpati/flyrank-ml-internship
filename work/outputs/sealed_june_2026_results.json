@@ -1,0 +1,73 @@
+{
+  "protocol": "Evaluated ONCE blind after locking 16 portable behavioral features on Cohorts A & B",
+  "train_cohorts": "Cohort A (Feb+Mar->Apr) + Cohort B (Mar+Apr->May)",
+  "train_rows": 179001,
+  "train_clients": 38,
+  "sealed_cohort": "Cohort C (Apr+May->Jun 2026)",
+  "sealed_rows": 102917,
+  "sealed_clients": 40,
+  "sealed_unseen_clients": 5,
+  "sealed_base_rate": 0.685,
+  "sealed_missing_target_rows": 1101,
+  "features": [
+    "log_imp_prev",
+    "log_imp_early",
+    "imp_mom_log_diff",
+    "imp_within_month_ratio",
+    "ctr_prev_pct",
+    "avg_pos_prev",
+    "has_pos_prev",
+    "pos_std_prev",
+    "days_with_imp_prev",
+    "days_with_imp_early",
+    "weekend_imp_share_prev",
+    "imp_early_present",
+    "ga4_avail_prev",
+    "log_sess_prev",
+    "eng_rate_prev_pct",
+    "scroll_rate_prev_pct"
+  ],
+  "seed": 42,
+  "results": [
+    {
+      "model": "Baseline Rule (ML-07 frozen)",
+      "base_rate": 0.685,
+      "precision_at_20": 0.85,
+      "precision_at_50": 0.86,
+      "precision_at_100": 0.88,
+      "precision_at_500": 0.962,
+      "roc_auc": 0.6144,
+      "avg_precision": 0.7742
+    },
+    {
+      "model": "Dummy (prior)",
+      "base_rate": 0.685,
+      "precision_at_20": 0.75,
+      "precision_at_50": 0.7,
+      "precision_at_100": 0.7,
+      "precision_at_500": 0.678,
+      "roc_auc": 0.5,
+      "avg_precision": 0.685
+    },
+    {
+      "model": "LogisticRegression (16 portable)",
+      "base_rate": 0.685,
+      "precision_at_20": 0.8,
+      "precision_at_50": 0.76,
+      "precision_at_100": 0.83,
+      "precision_at_500": 0.86,
+      "roc_auc": 0.5591,
+      "avg_precision": 0.7246
+    },
+    {
+      "model": "RandomForest (16 portable)",
+      "base_rate": 0.685,
+      "precision_at_20": 0.9,
+      "precision_at_50": 0.88,
+      "precision_at_100": 0.9,
+      "precision_at_500": 0.916,
+      "roc_auc": 0.6566,
+      "avg_precision": 0.8028
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ablation": [
+    {
+      "Feature Set": "BEFORE (44 feats)",
+      "RF_Random_AUC": 0.7877,
+      "RF_Holdout_AUC": 0.5194,
+      "RF_GKF_OOF_AUC": 0.6113,
+      "RF_GKF_OOF_AP": 0.6296,
+      "RF_May_OOT_AUC": 0.6805,
+      "RF_May_OOT_AP": 0.7361,
+      "RF_May_P@50": 1.0,
+      "LR_Holdout_AUC": 0.486,
+      "LR_May_OOT_AUC": 0.6049
+    },
+    {
+      "Feature Set": "AFTER (16 portable)",
+      "RF_Random_AUC": 0.7578,
+      "RF_Holdout_AUC": 0.711,
+      "RF_GKF_OOF_AUC": 0.6519,
+      "RF_GKF_OOF_AP": 0.6894,
+      "RF_May_OOT_AUC": 0.7039,
+      "RF_May_OOT_AP": 0.7682,
+      "RF_May_P@50": 1.0,
+      "LR_Holdout_AUC": 0.6244,
+      "LR_May_OOT_AUC": 0.5955
+    }
+  ]
+}

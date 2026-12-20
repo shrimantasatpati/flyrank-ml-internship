@@ -74,6 +74,26 @@ MODEL_CAT_FEATURES = [
     "main_intent",
 ]
 
+# Portable behavioral-only signals (ML-09 validated ablation — drops static client fingerprints!)
+PORTABLE_NUM_FEATURES = [
+    "log_imp_prev",
+    "log_imp_early",
+    "imp_mom_log_diff",
+    "imp_within_month_ratio",
+    "ctr_prev_pct",
+    "avg_pos_prev",
+    "has_pos_prev",
+    "pos_std_prev",
+    "days_with_imp_prev",
+    "days_with_imp_early",
+    "weekend_imp_share_prev",
+    "imp_early_present",
+    "ga4_avail_prev",
+    "log_sess_prev",
+    "eng_rate_prev_pct",
+    "scroll_rate_prev_pct",
+]
+
 # Context / grouping / audit columns (NEVER passed as model features)
 CONTEXT_COLS = ["client_hash_id", "content_hash_id", "keyword_hash_id", "url_hash_id"]
 
