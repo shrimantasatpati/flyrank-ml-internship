@@ -1,0 +1,42 @@
+{
+  "signal_verdicts": {
+    "signal_1_momentum": "CONFIRMED",
+    "signal_2_ctr_in_tier": "CONFIRMED",
+    "signal_3_age": "MIXED"
+  },
+  "metrics": [
+    {
+      "slice": "Cohort A full (Apr)",
+      "n": 80726,
+      "base_rate": 0.5489,
+      "precision_at_20": 0.75,
+      "precision_at_50": 0.76,
+      "precision_at_100": 0.76,
+      "roc_auc": 0.5693,
+      "avg_precision": 0.6085
+    },
+    {
+      "slice": "Cohort A client_holdout test",
+      "n": 4736,
+      "base_rate": 0.8431,
+      "precision_at_20": 1.0,
+      "precision_at_50": 0.96,
+      "precision_at_100": 0.97,
+      "roc_auc": 0.6912,
+      "avg_precision": 0.9173
+    },
+    {
+      "slice": "Cohort B out-of-time (May)",
+      "n": 98275,
+      "base_rate": 0.5632,
+      "precision_at_20": 0.95,
+      "precision_at_50": 0.86,
+      "precision_at_100": 0.88,
+      "roc_auc": 0.5887,
+      "avg_precision": 0.6571
+    }
+  ],
+  "top_20_clients": 4,
+  "top_50_clients": 8,
+  "top_20_declined_hits": 15
+}
