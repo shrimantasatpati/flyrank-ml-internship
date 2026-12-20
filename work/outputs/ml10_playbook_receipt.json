@@ -1,0 +1,109 @@
+{
+  "blend_formula": "0.60 * RF_16_portable + 0.40 * ML07_baseline",
+  "cohort_c_rows": 102917,
+  "cohort_c_clients": 40,
+  "monthly_base_rates": {
+    "Apr 2026 (Cohort A)": 0.5489,
+    "May 2026 (Cohort B)": 0.5632,
+    "Jun 2026 (Cohort C)": 0.685
+  },
+  "blended_metrics_jun26": {
+    "precision_at_20": 0.85,
+    "precision_at_50": 0.9,
+    "precision_at_100": 0.93,
+    "precision_at_500": 0.982,
+    "roc_auc": 0.6676,
+    "avg_precision": 0.8093
+  },
+  "uncapped_top50_clients": 9,
+  "capped_top50_clients": 10,
+  "capped_top50_hits": 46,
+  "top1000_action_mix": {
+    "refresh": 1000
+  },
+  "tier_summary": [
+    {
+      "priority_tier": "P1_top_50",
+      "pages": 50,
+      "total_imp_prev": 265262.0,
+      "mean_imp_prev": 5305.240234375,
+      "observed_decline_rate": 0.9,
+      "median_rf_prob": 0.8744999766349792
+    },
+    {
+      "priority_tier": "P2_51_250",
+      "pages": 200,
+      "total_imp_prev": 1110926.0,
+      "mean_imp_prev": 5554.6298828125,
+      "observed_decline_rate": 0.99,
+      "median_rf_prob": 0.8640000224113464
+    },
+    {
+      "priority_tier": "P3_251_1000",
+      "pages": 750,
+      "total_imp_prev": 3928966.0,
+      "mean_imp_prev": 5238.62109375,
+      "observed_decline_rate": 0.9667,
+      "median_rf_prob": 0.8499000072479248
+    },
+    {
+      "priority_tier": "Monitor",
+      "pages": 101917,
+      "total_imp_prev": 242434000.0,
+      "mean_imp_prev": 2378.739501953125,
+      "observed_decline_rate": 0.6822,
+      "median_rf_prob": 0.4481000006198883
+    }
+  ],
+  "precision_at_k_curve": [
+    {
+      "K": 20,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.8500000238418579,
+      "RF (16 portable)": 0.8999999761581421,
+      "Blended (60/40)": 0.8500000238418579
+    },
+    {
+      "K": 50,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.8600000143051147,
+      "RF (16 portable)": 0.8999999761581421,
+      "Blended (60/40)": 0.8999999761581421
+    },
+    {
+      "K": 100,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.8799999952316284,
+      "RF (16 portable)": 0.8999999761581421,
+      "Blended (60/40)": 0.9300000071525574
+    },
+    {
+      "K": 250,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.9279999732971191,
+      "RF (16 portable)": 0.9200000166893005,
+      "Blended (60/40)": 0.972000002861023
+    },
+    {
+      "K": 500,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.9620000123977661,
+      "RF (16 portable)": 0.9259999990463257,
+      "Blended (60/40)": 0.9819999933242798
+    },
+    {
+      "K": 1000,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.9750000238418579,
+      "RF (16 portable)": 0.9419999718666077,
+      "Blended (60/40)": 0.9679999947547913
+    },
+    {
+      "K": 2500,
+      "Base rate": 0.6849500082590826,
+      "Baseline (ML-07)": 0.9164000153541565,
+      "RF (16 portable)": 0.9315999746322632,
+      "Blended (60/40)": 0.9391999840736389
+    }
+  ]
+}
