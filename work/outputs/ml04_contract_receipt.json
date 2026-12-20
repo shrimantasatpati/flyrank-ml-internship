@@ -1,0 +1,15 @@
+{
+  "cohort_a_rows": 80726,
+  "cohort_a_clients": 27,
+  "cohort_a_decline_rate": 0.5489,
+  "grain_2026_03_duplicates": 0,
+  "query_90d_window": [
+    "2026-04-02",
+    "2026-06-30"
+  ],
+  "updated_after_2026_03_31": 382739,
+  "leaky_test_auc": 1.0,
+  "clean_5feat_auc": 0.5755,
+  "clean_5feat_p50": 0.9,
+  "test_base_rate": 0.8431
+}
